@@ -55,10 +55,10 @@ main {
     @apply w-dvw overflow-x-hidden;
   }
   nav {
-    @apply fixed top-0 left-0 w-full flex justify-between items-center md:p-16 p-5 z-[100];
+    @apply fixed top-0 left-0 w-full flex justify-between items-center md:p-16 p-5 z-100;
   }
   .gradient-title {
-    @apply md:text-[8rem] text-[5rem] font-round-bold !font-extrabold uppercase md:leading-[7rem] leading-[4.5rem] text-center bg-gradient-to-r from-pink-400 via-red-400 to-orange-400 bg-clip-text text-transparent;
+    @apply md:text-[8rem] text-[5rem] font-round-bold font-extrabold! uppercase md:leading-28 leading-18 text-center bg-linear-to-r from-pink-400 via-red-400 to-orange-400 bg-clip-text text-transparent;
   }
   .hero-section {
     @apply w-dvw h-dvh relative overflow-hidden;
@@ -76,7 +76,7 @@ main {
       @apply rounded-full md:size-28 size-20 bg-white absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex justify-center items-center;
     }
     .fake-logo-wrapper {
-      @apply absolute z-50 xs:top-[9.5rem] sm:top-[12.8rem] md:top-[8.5rem] 2xl:top-44 3xl:top-48 left-1/2 -translate-x-1/2;
+      @apply absolute z-50 xs:top-38 sm:top-[12.8rem] md:top-34 2xl:top-44 3xl:top-48 left-1/2 -translate-x-1/2;
     }
     .overlay-logo {
       @apply size-full object-cover opacity-0 w-60 md:w-60 2xl:w-72 3xl:w-80;
@@ -84,14 +84,14 @@ main {
   }
   .first-vd-wrapper {
     .first-vd {
-      @apply size-full object-cover md:[object-position:50%_center] [object-position:75%_center];
+      @apply size-full object-cover md:object-[50%_center] object-[75%_center];
     }
   }
   .entrance-message {
     @apply absolute inset-0 w-full h-dvh overflow-hidden z-20 opacity-100;
 
     .entrance-logo {
-      @apply 2xl:w-72 3xl:w-80 md:w-60 w-48 absolute xs:top-[9.5rem] sm:top-[12.8rem] md:top-[8.5rem] 2xl:top-44 3xl:top-48 left-1/2 -translate-x-1/2;
+      @apply 2xl:w-72 3xl:w-80 md:w-60 w-48 absolute xs:top-38 sm:top-[12.8rem] md:top-34 2xl:top-44 3xl:top-48 left-1/2 -translate-x-1/2;
     }
 
     .text-wrapper {
@@ -114,21 +114,21 @@ main {
       @apply bg-yellow lg:h-[80vh] w-auto -translate-x-5;
 
       img {
-        @apply size-full object-cover [object-position:5%_center] hover:scale-[0.98] transition duration-700 ease-in-out;
+        @apply size-full object-cover object-[5%_center] hover:scale-[0.98] transition duration-700 ease-in-out;
       }
     }
     .jason-2 {
       @apply bg-yellow h-[90vh] w-auto md:mt-36 mt-20 -translate-x-5;
 
       img {
-        @apply size-full object-cover [object-position:80%_center] hover:scale-x-[0.97] hover:scale-y-[0.98] transition duration-700 ease-in-out;
+        @apply size-full object-cover object-[80%_center] hover:scale-x-[0.97] hover:scale-y-[0.98] transition duration-700 ease-in-out;
       }
     }
     .jason-3 {
       @apply bg-yellow h-[50vh] md:w-[60%] -translate-x-5;
 
       img {
-        @apply size-full object-cover [object-position:42%_center] hover:scale-[0.97] transition duration-700 ease-in-out;
+        @apply size-full object-cover object-[42%_center] hover:scale-[0.97] transition duration-700 ease-in-out;
       }
     }
   }
@@ -154,21 +154,21 @@ main {
       @apply bg-yellow lg:h-[80vh] w-auto -translate-x-5;
 
       img {
-        @apply size-full object-cover [object-position:85%_center] hover:scale-[0.98] transition duration-700 ease-in-out;
+        @apply size-full object-cover object-[85%_center] hover:scale-[0.98] transition duration-700 ease-in-out;
       }
     }
     .lucia-2 {
       @apply bg-yellow lg:h-[60vh] lg:w-[70%] w-[80%] md:my-36 my-20 lg:-translate-x-5 translate-x-5;
 
       img {
-        @apply size-full object-cover [object-position:50%_center] hover:scale-x-[0.98] hover:scale-y-[0.98] transition duration-700 ease-in-out;
+        @apply size-full object-cover object-[50%_center] hover:scale-x-[0.98] hover:scale-y-[0.98] transition duration-700 ease-in-out;
       }
     }
     .lucia-3 {
       @apply bg-yellow lg:h-[90vh] md:w-[60%] -translate-x-5;
 
       img {
-        @apply size-full object-cover [object-position:62%_center] hover:scale-x-[0.98] hover:scale-y-[0.99] transition duration-700 ease-in-out;
+        @apply size-full object-cover object-[62%_center] hover:scale-x-[0.98] hover:scale-y-[0.99] transition duration-700 ease-in-out;
       }
     }
   }
